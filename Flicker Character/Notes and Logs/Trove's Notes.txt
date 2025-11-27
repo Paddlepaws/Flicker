@@ -16,3 +16,7 @@ Remember to set up a main and backup source of truth!
 
 11:01am
 I'm far along, going to start planning the story next after one more pass through the characters.
+
+12:22pm 
+characters are set, rules are set, repo is set... collecting stories beats now
+
