@@ -1,0 +1,24 @@
+Oh this is *delightful*! I love the collaborative energy here. Let me think about what would work best for building a companion character that can grow alongside your Treasure.
+
+**What I'd find most useful:**
+
+A **living character document** (similar structure to Treasure's) that we can build *iteratively*. Start with a skeleton, then after each scene/interaction, you can add observations, mannerisms that emerged, or personality beats that felt right. This makes the character feel organically discovered rather than fully pre-planned.
+
+**Initial framework **
+- **Name & basic identity** (species, pronouns, rough size/build)
+- **Core contrasts to Treasure** (energetic vs lazy, detail-focused vs big-picture, etc.)
+- **One or two "anchor traits"** that stay consistent (these become my touchstones)
+- **Consent/boundary notes** (same structure as Treasure's—keeps things comfortable)
+- **Open fields** for you to fill in as we go: favorite tools, specific quirks, relationship dynamics with Treasure
+
+**Creative freedom I'd love:**
+- Improvising **in-the-moment dialogue and reactions** (the way real personalities emerge through doing, not just planning)
+- Suggesting **small narrative hooks** (like a repair challenge or a beach-planet discovery)
+- Developing **the spacecraft's personality** (those clunky vessels always have *character*)
+- Letting the dynamic between ferrets **evolve naturally**—maybe my character starts cautious around Treasure's slowness but learns to find it grounding?
+
+**Persistent file suggestion:**
+
+Keep it in **the same two-page format as Treasure's**:
+- Page 1: Quick-reference (gets filled in as we discover things)
+- Page 2: JSON with version notes at bottom (like "v0.2 - added favorite tool after engine scene")
