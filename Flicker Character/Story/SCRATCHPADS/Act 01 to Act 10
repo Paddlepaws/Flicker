@@ -1,0 +1,68 @@
+### Path B — Slow Start: Story Beats (Action-Focused)
+
+1) Preflight Stabilization — Objective: finish mechanical fixes and verify wing integrity.
+   - Facts: Flicker completes remaining micro-adjustments, Treasure verifies tool inventory and secures saddlebags.
+   - Obstacle: intermittent coolant micro-leak triggers a false alarm on the diagnostic suite.
+   - Outcome: leak is contained; diagnostic flagged a marginal valve tolerance that will need monitoring during initial ascent.
+   - Hook: leave a physical marker (a temporary clamp or id tag) that will show up in later scenes if the valve drifts.
+
+2) Systems Mapping & Inventory — Objective: catalogue ship systems and parts before launch.
+   - Facts: Treasure spreads schematics; Flicker maps power routing and labels 'friends' vs 'enemies' (systems that will hold vs likely fail).
+   - Obstacle: an undocumented subsystem draws power intermittently (unknown source in aft-bay).
+   - Outcome: they isolate the draw to an old sensor array; they cap it for now and log coordinates for later investigation.
+   - Hook: the sensor array has an old registry identifier pointing to a previous crew or port.
+
+3) Naming & Minor Rituals — Objective: anchor the ship as a shared asset and morale boost.
+   - Facts: the pair debate a ship name through practical criteria (survivable, aerodynamic, lucky). They perform a small ritual (Flicker 'listens' to wing resonance; Treasure hums a dook) to confirm readiness.
+   - Obstacle: small disagreement over whether to add a makeshift charm to the bridge (Treasure's rope vs Flicker's technical tag).
+   - Outcome: compromise—both items fixed to the console; morale increased.
+   - Hook: the charm later helps pass an informal checkpoint when meeting others.
+
+4) Short-Hop Shakedown — Objective: perform a low-altitude hop to test valve tolerances and coolant stability.
+   - Facts: climb to a low ballistic arc, hold in-system for diagnostics and minor maneuvers.
+   - Obstacle: marginal valve tolerance causes a subtle sway during a banking maneuver; Flicker must recalibrate mid-hop.
+   - Outcome: Flicker stabilizes articulation; they return for a brief post-hop inspection and find a loose fastener that explains the sway.
+   - Hook: loose fastener threads point to a particular manufacturer stamped on them—possible lead for parts.
+
+5) Harbor Visit: Parts & Contacts — Objective: resupply and follow a lead for replacement parts.
+   - Facts: they land at a small orbital waystation/market; Treasure trades favors and barter for a replacement fastener and a lead on a used ansible component.
+   - Obstacle: part is held by a salvage crew who wants labor in exchange.
+   - Outcome: Flicker trades labor (repairs) for the part; they secure a route to another minor world with promising salvage.
+   - Hook: salvage crew mentions an unregistered freighter with salvageable comm gear.
+
+6) Discovery in the Aft-Bay — Objective: investigate an undocumented subsystem referenced in diagnostics.
+   - Facts: Flicker and Treasure open the aft-bay and find a sealed compartment containing an old flight log and a corrupted comm packet.
+   - Obstacle: compartment is wired to a legacy routing that interferes with the ship's main bus; opening it risks shorting primary systems.
+   - Outcome: they extract the log and patch routing; log contains a name and a coordinate hint pointing to a derelict platform.
+   - Hook: coordinates seed a side-quest to explore the derelict for ansible fragments.
+
+7) Calibration & Routine — Objective: set up monitoring routines and interchangeable part stowage.
+   - Facts: Flicker installs a temporary monitoring clamp on the tertiary valve (the physical marker from Beat 1), scripts an alert for tolerance drift, and re-indexes spare parts in Treasure's saddlebags.
+   - Obstacle: a mis-shelved component causes a short in a diagnostic run.
+   - Outcome: they correct inventory mapping; Flicker designs a small bracket to secure the parts properly.
+   - Hook: the bracket’s blueprint is unique enough that when scanned later, it returns a maker's tag—another lead.
+
+8) Crew Rhythm & Interpersonal Logistics — Objective: establish daily routines and division of labor for long hops.
+   - Facts: Flicker dedicates morning inspection and midflight recalibration; Treasure handles longer-term navigation and barter; both share evenings for map plotting.
+   - Obstacle: fatigue accumulation—crew rest cycles unaligned, causing minor mistakes in early runs.
+   - Outcome: they formalize staggered rest schedules and a simple signaling protocol (stripe pulses + dook) to avoid overlap errors.
+   - Hook: the protocol is later crucial during a storm approach when hands are tired.
+
+9) Minor Setback, Major Lead — Objective: test the network of leads for ansible parts.
+   - Facts: following the salvage crew lead, they travel to a fringe moon and recover a partial comm-router that includes a compatible connector.
+   - Obstacle: the connector is fused and requires an anneal process not possible on-board.
+   - Outcome: they accept a short-term berth at a nearby repair slip to anneal the part; in exchange, Flicker offers to patch a hull vent on the slip's patrol skiff.
+   - Hook: the slipmaster mentions a rumored cache of pre-ansible components on an uncharted beach-world.
+
+10) Decision Point — Objective: choose whether to chase the new cache lead immediately or continue methodical system-hopping.
+   - Facts: they hold a planning session with the new parts, updated map, and the repaired comm-router.
+   - Obstacle: chasing the cache risks fuel/time and may expose them to salvage competition.
+   - Outcome Options: (a) pursue the cache (leads to high-stakes Action A later), or (b) continue planned slow-route, consolidating resources and reputation (keeps Path B momentum).
+   - Hook: the choice yields divergent story forks—either immediate high-stakes adventure or steady buildup toward a later confrontation.
+
+#### Implementation Notes (for continuity)
+
+- Track physical markers (clamps, tags, bracket blueprints) as continuity devices across beats; they are factual objects that can trigger recalling or side-quests.
+- Use short, observable outcomes per beat (part acquired, diagnostic passed, coordinate logged) rather than emotional beats—this keeps the section fact-focused and useful for plotting.
+- Keep the ship as a locus for new data: old logs, weird subroutines, and hidden compartments should surface gradually to seed future beats.
+- Timing: Beats 1–4 can play out within the first in-world day to week; Beats 5–9 span the next several in-world weeks; Beat 10 is the choice node leading to the next arc.
