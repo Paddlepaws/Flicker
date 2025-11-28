@@ -20,3 +20,10 @@ I'm far along, going to start planning the story next after one more pass throug
 12:22pm 
 characters are set, rules are set, repo is set... collecting stories beats now
 
+
+11/28/2025
+12:06pm 
+I had a great first day yesterday, then did some irl stuff. I got a first few bites of story done, and now I have a grandiose plan for a looong story to work through piece by piece going forward! So exciting! I'm happy to figure out how to add to the character json's along the way. I'll definitely be figuring out how to have the LLM (or me!) /add/ notes, character info, quirks, goals, all to the persistent character file, as we go....
+
+12:09pm
+I'm gonna show Claude my whole github repo now that it's set up!
